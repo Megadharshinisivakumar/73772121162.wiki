@@ -77,6 +77,60 @@ Q3: Jenkins
 
 1.Download and install Jenkins in the Ubuntu VM
 
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/f9d914cd-a49b-4afe-9410-4212d861e0f0)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/c3e77a89-1ace-407d-b31f-5410352919dc)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/25e01ec6-e6b3-4757-ab1c-52839483e51e)
+
+2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/8098177f-f707-4de0-8d55-39b3bbcf6143)
+
+3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/81ae2d07-79f3-4215-8340-896b883532d7)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/bb1eec02-3f76-42c1-904b-2d2a03229911)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/37c2c45f-d831-44bb-b578-634e7d5f0eb3)
+
+Q4: Create react app
+
+1.Create a basic react app
+
+![version](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/7036aebb-91d9-4c9e-8838-b99d0f38c9f2)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/7d873b39-e3ad-4cd2-afbc-a1f3262c9bfb)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/b00ff819-5a96-49b4-9e2b-85de627f41ad)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/6b79a865-18da-4024-943a-69e6694332c9)
+
+2.Edit the app to display the below mentioned details:
+
+a.Name:
+
+b.Department:
+
+c.Year:
+
+d.Register Number:
+
+e.Area of Interest:
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/677d3cb7-d97c-4547-bfc2-93a026cdc468)
+
+3.Testing the app locally
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/71e2a05a-6d7a-43fa-bdb0-9e7bda378761)
+
+4.Deploy the same app in Github Pages
+
+
+
+
+
 
 
 
