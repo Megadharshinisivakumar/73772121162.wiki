@@ -137,6 +137,10 @@ Q5: Deploy the app in Github Pages via Jenkins
 
 ![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/9678dfc1-5575-46ba-9929-2007c6a55107)
 
+2.Automate the deployment of above created code in this job. The job should be successfully executed
+
+
+
 
 
 
