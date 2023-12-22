@@ -63,9 +63,7 @@ e.Area of Interest:
 ![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/598f0106-822b-4c22-aa92-58b6b36e9d20)
 
 5.Add the file to the staging area.
-
 6.Commit the file to the repo.
-
 7.Push the file to the remote repo.
 
 ![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/a3283c4b-e574-4613-8aa6-5fd22c4fa799)
@@ -126,6 +124,20 @@ e.Area of Interest:
 ![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/71e2a05a-6d7a-43fa-bdb0-9e7bda378761)
 
 4.Deploy the same app in Github Pages
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/ee0c2227-d58b-4e06-bcdd-ff9cfc69f6b7)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/20c73a6b-68f1-4eb1-a5a5-58c9dceb78fe)
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/4eaa2503-40a6-46ce-8e05-21fa0b3482d7)
+
+Q5: Deploy the app in Github Pages via Jenkins
+
+1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/9678dfc1-5575-46ba-9929-2007c6a55107)
+
+
 
 
 
