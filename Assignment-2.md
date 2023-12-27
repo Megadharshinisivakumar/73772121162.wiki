@@ -28,6 +28,18 @@ c.Install the package called tree
 
 ![ga](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/1db92e32-f10d-4401-9a0e-54fec38152be)
 
+Q2: Containerization and Orchestration | Docker
+
+1. Download and install Docker in the Ubuntu VM
+
+![doc](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/e53b0c5a-746c-4bfc-9baa-fb549012887e)
+
+2. Create an account in DockerHub with the personal email ID
+
+3. Do the following things in the Docker: a. Pull the image called alpine b. Tag the alpine image with your register_number c. Push the new image to the dockerhub
+
+![dock](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/8dd9a3d8-c10a-49ee-b3c0-50ea05468837)
+
 Q3: Prometheus
 
 1.Download and install Prometheus in the Ubuntu VM
