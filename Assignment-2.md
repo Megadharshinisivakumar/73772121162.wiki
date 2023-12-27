@@ -4,13 +4,15 @@ Q1: Configuration Management
 
 1.Download and install Ansible in the Ubuntu VM
 
-![aa1](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/a56850e0-ff97-4050-a16d-a63db389f156)
+![a 1](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/89e307c8-3281-4e76-9a17-6deec743714e)
 
 2.Write a playbook to perform the below mentioned things:
 
 a.Create a file named Registration_Number.txt
 
 b.Create a file named Registration_Number
+
+![aa1](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/a56850e0-ff97-4050-a16d-a63db389f156)
 
 ![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/9a026b59-b271-4223-b72e-2f8acdcabf5d)
 
@@ -21,6 +23,10 @@ c.Install the package called tree
 ![tree](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/32c92809-c4cf-4fe3-bb20-85734319ff00)
 
 3.Commit the Ansible playbook to GitHub repo
+
+![image](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/2a7487bd-25a9-4e4d-bff1-bb6dc306a7e8)
+
+![ga](https://github.com/Megadharshinisivakumar/73772121162/assets/146860852/1db92e32-f10d-4401-9a0e-54fec38152be)
 
 Q3: Prometheus
 
